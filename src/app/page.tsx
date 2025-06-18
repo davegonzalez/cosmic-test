@@ -20,7 +20,7 @@ export default function Home() {
             Get started by editing <code>src/app/page.tsx</code>.
           </li>
           <li>lets see if this actually works.</li>
-          <li>new commit!</li>
+          <li>commit #2</li>
         </ol>
 
         <LogButton />
