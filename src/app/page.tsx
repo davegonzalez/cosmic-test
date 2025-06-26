@@ -19,7 +19,7 @@ export default function Home() {
           <li>
             Get started by editing <code>src/app/page.tsx</code>.
           </li>
-          <li>lets see if this actually works.</li>
+          <li>lets see if this actually works. new commit</li>
           <li>commit #2</li>
         </ol>
 
